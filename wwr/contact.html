@@ -31,7 +31,7 @@
 
     <main>
 
-        <h1>Contact Us</h1>
+        <h1>Contact Us | Namibe River Adventures</h1>
 
         <section class="company-info">
             <h2>Our Information</h2>
@@ -99,30 +99,34 @@
                 <fieldset>
                     <legend>Message Purpose</legend>
 
-                    <label>
+                    <label for="general">
                         <input
                             type="radio"
+                            id="general"
                             name="purpose"
                             value="general"
                             required>
                         General Inquiry
                     </label>
 
-                    <label>
+                    <label for="reservation">
                         <input
                             type="radio"
+                            id="reservation"
                             name="purpose"
                             value="reservation">
                         Reservation Question
                     </label>
 
-                    <label>
+                    <label for="website">
                         <input
                             type="radio"
+                            id="website"
                             name="purpose"
                             value="website">
                         Website Suggestion
                     </label>
+
                 </fieldset>
 
                 <fieldset>
@@ -138,7 +142,7 @@
                         required></textarea>
                 </fieldset>
 
-                <label class="newsletter">
+                <label for="newsletter" class="newsletter">
                     <input
                         type="checkbox"
                         id="newsletter"
