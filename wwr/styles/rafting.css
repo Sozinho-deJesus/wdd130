@@ -362,3 +362,79 @@ footer .socialmedia img {
         justify-content: center;
     }
 }
+
+
+/* CONTACT PAGE */
+
+.company-info {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.company-info iframe {
+    border: 0;
+    margin-top: 20px;
+}
+
+.employees {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 30px;
+    text-align: center;
+}
+
+.employees figure {
+    width: 250px;
+}
+
+.employees img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.contact-form button {
+    padding: 12px;
+    background-color: #055A05;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #264653;
+}
+
+.newsletter {
+    margin: 10px 0;
+}
